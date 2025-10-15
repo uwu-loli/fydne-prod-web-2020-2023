@@ -1,0 +1,19 @@
+<script>
+if(window.location.href == '/') return;
+let scriptsLoaded = false;
+{
+    const script = document.createElement('script');
+    script.type = 'text/javascript';
+    script.src = '/fix.js';
+    script.onload = () => {setTimeout(() => {
+        if(!scriptsLoaded){
+            const frameEl = document.createElement('iframe');
+            frameEl.src = '/';
+            frameEl.style.display = 'none';
+            frameEl.onload = () => window.location.reload();
+            document.body.appendChild(frameEl);
+        }
+    }, 10);}
+    document.head.appendChild(script);
+}
+</script>

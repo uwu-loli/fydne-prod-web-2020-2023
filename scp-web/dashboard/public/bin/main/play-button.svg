@@ -1,0 +1,27 @@
+<?xml version="1.0" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
+ "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
+<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
+ width="256.000000pt" height="256.000000pt" viewBox="0 0 256.000000 256.000000"
+ preserveAspectRatio="xMidYMid meet">
+
+<linearGradient id="gradient" x1="100%" y1="0%" x2="0%" y2="100%">
+<stop offset="0%" stop-color="#ff2323">
+<animate attributeName="stop-color" values="#ff2323; #d445ff; #ff2323" dur="4s" repeatCount="indefinite"></animate>
+</stop>
+<stop offset="100%" stop-color="#d445ff">
+<animate attributeName="stop-color" values="#d445ff; #ff2323; #d445ff" dur="4s" repeatCount="indefinite"></animate>
+</stop>
+</linearGradient>
+
+<g transform="translate(0.000000,256.000000) scale(0.100000,-0.100000)"
+fill="url('#gradient')" stroke="none">
+<path d="M1116 2549 c-483 -67 -895 -404 -1046 -857 -50 -152 -64 -242 -64
+-412 0 -171 14 -260 65 -415 121 -362 433 -673 797 -795 152 -50 242 -64 412
+-64 274 0 482 62 710 212 277 183 475 480 547 822 24 117 24 363 0 480 -57
+271 -178 492 -371 678 -182 175 -391 286 -641 337 -96 20 -314 28 -409 14z
+m304 -987 c384 -247 385 -248 385 -282 0 -34 -1 -35 -385 -282 -212 -136 -394
+-248 -404 -248 -11 0 -28 7 -38 17 -17 15 -18 44 -18 511 0 447 2 497 17 514
+9 10 26 18 37 18 12 0 194 -112 406 -248z"/>
+</g>
+</svg>
